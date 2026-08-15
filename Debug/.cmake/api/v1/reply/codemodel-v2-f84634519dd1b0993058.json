@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "HWPRobot",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "HWPRobot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-HWPRobot-Debug-0fb42eaa1e2048126704.json",
+					"name" : "HWPRobot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "HWPRobot.elf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-HWPRobot.elf-Debug-40fdaa21a85ee4199025.json",
+					"name" : "HWPRobot.elf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "disassemble_HWPRobot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-disassemble_HWPRobot-Debug-4baf456a7f019933220c.json",
+					"name" : "disassemble_HWPRobot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "upload_HWPRobot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-upload_HWPRobot-Debug-e6c6be6537536d013296.json",
+					"name" : "upload_HWPRobot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "upload_HWPRobot_eeprom::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-upload_HWPRobot_eeprom-Debug-d9afd45700ad000e4949.json",
+					"name" : "upload_HWPRobot_eeprom",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/nilsw/Desktop/HWP/HWPRobot/Debug",
+		"source" : "C:/Users/nilsw/Desktop/HWP/HWPRobot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

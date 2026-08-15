@@ -1,0 +1,2386 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__subsf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o) (__addsf3x)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan2.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj (atan2f)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan2.o) (atanf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(cmpsf2.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__ltsf2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__divsf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3.o) (__divsf3x)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixsfsi.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__fixsfsi)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixsfsi.o) (__fixunssfsi)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__floatunsisf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fma.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (fmaf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_cmp.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(cmpsf2.o) (__fp_cmp)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o) (__fp_inf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o) (__fp_nan)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powser.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o) (__fp_powser)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o) (__fp_pscA)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o) (__fp_pscB)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o) (__fp_round)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o) (__fp_split3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o) (__fp_zero)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(gesf2.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__gesf2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (hypotf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(inverse.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o) (__inversef)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(ldexp.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o) (ldexpf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__mulsf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3x.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o) (__mulsf3x)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj (sinf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sqrt.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj (sqrtf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(square.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o) (squaref)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_mpack.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o) (__fp_mpack)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_norm2.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sqrt.o) (__fp_norm2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_rempio2.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o) (__fp_rempio2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o) (__fp_sinus)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powsodd.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o) (__fp_powsodd)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_truncdfsf2.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__truncdfsf2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_floatsidf.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__floatsidf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_extendsfdf2.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__extendsfdf2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__adddf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sub.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__subdf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_mul.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__muldf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_div.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (__divdf3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (sinl)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_cos.o)
+                              CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj (cosl)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o (exit)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (__do_copy_data)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj (__do_clear_bss)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj (__muluhisi3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_floatsidf.o) (__f7_floatsidf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o) (__f7_set_u32)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o) (__f7_add)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sub.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sub.o) (__f7_sub)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_mul.o) (__f7_mul)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_div.o) (__f7_div)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_float.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_extendsfdf2.o) (__f7_extendsfdf2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_truncdfsf2.o) (__f7_truncdfsf2)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o) (__f7_sin)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cos.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_cos.o) (__f7_cos)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o) (__f7_sincos)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_abscmp_msb_ge.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_abscmp_msb_ge)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_cmp)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o) (__f7_cmp_unordered)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_const_pi.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_const_pi_P)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_classify.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o) (__f7_classify_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o) (__f7_clr_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_cmp_mant.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o) (__f7_cmp_mant_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_copy_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_P.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_copy_P_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o) (__f7_normalize_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o) (__f7_call_dd_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_ddd.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o) (__f7_call_ddd_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o) (__umulhisi3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__prologue_saves__)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__epilogue_restores__)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_msub)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o) (__f7_addsub)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o) (__f7_mulx)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_square.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_square)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o) (__f7_divx)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Iadd.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_Iadd)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Isub.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_Isub)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Imul.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_Imul)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_IRsub.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_IRsub)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o) (__f7_get_double)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o) (__f7_set_double_impl)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_floor)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_horner.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o) (__f7_horner)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_mul_mant.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o) (__f7_mul_mant_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_mant.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o) (__f7_copy_mant_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o) (__f7_addsub_mant_scaled_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_load.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o) (__f7_load_mant.clr_CA_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o) (__f7_normalize.store_with_flags_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store_expo.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o) (__f7_store_expo_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_div.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o) (__f7_div_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o) (__ashldi3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o) (__lshrdi3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o) (__adddi3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o) (__adddi3_s8)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o) (__subdi3)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o) (__cmpdi2_s8)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o) (__clr_8)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_madd_msub.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o) (__f7_madd_msub)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o) (__f7_truncx)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr_mant_lsbs.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o) (__f7_clr_mant_lsbs_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o) (__f7_store_mant.with_flags_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clz.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o) (__f7_clzdi2_asm)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(malloc.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj (malloc)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(memcpy.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj (memcpy)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj (vsnprintf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf_p.o)
+                              CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj (vsnprintf_P)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o) (vfprintf)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen_P.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o) (strnlen_P)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o) (strnlen)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(fputc.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o) (fputc)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(ultoa_invert.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o) (__ultoa_invert)
+C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+                              C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o) (__negsi2)
+
+Discarded input sections
+
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .text.communication_clearCallback
+                0x00000000       0x12 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .text.communication_getErrors
+                0x00000000        0xa CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .text.ADC_getLastValue
+                0x00000000       0x3e CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .text.ADC_isUpToDate
+                0x00000000       0x26 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .text.ADC_setUpToDate
+                0x00000000       0x24 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .debug_info    0x00000000       0x5e CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .debug_abbrev  0x00000000       0x26 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .debug_aranges
+                0x00000000       0x18 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .debug_line    0x00000000       0x35 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .debug_str     0x00000000      0x139 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .debug_line_str
+                0x00000000       0xbe CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .text.uart_TXBufSpaceAvailable1
+                0x00000000       0x14 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .text.uart_getTXBufSpace1
+                0x00000000        0xe CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .text.uart_waitRXAvailable1
+                0x00000000       0x24 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .text.uart_isRXBufOverflow1
+                0x00000000       0x12 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .text.Motor_setPWM_A
+                0x00000000       0x3e CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .text.Motor_setPWM_B
+                0x00000000       0x3e CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .text.Motor_stopA
+                0x00000000       0x1c CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .text.Motor_stopB
+                0x00000000       0x1c CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .text.pathFollower_getLookaheadDistance
+                0x00000000       0x12 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .text.pathFollower_getSegmentLimit
+                0x00000000        0x6 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .text.pathFollower_setCallback
+                0x00000000        0xa CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .text.pathFollower_removeCallback
+                0x00000000        0xa CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .text.labyrinth_getWallIndex
+                0x00000000       0x56 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .text.labyrinth_clearAllWalls
+                0x00000000       0x10 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .text.rdp_command
+                0x00000000       0x98 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .text.remoteDataProcessing_command
+                0x00000000       0x22 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .text.remoteDataProcessing_command_maxLength
+                0x00000000       0x22 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .text.remoteDataProcessing_clear
+                0x00000000       0x24 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_info    0x00000000      0x3d8 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_abbrev  0x00000000      0x196 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_loclists
+                0x00000000      0x124 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_aranges
+                0x00000000       0x38 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_rnglists
+                0x00000000       0x26 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_line    0x00000000      0x22e CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_str     0x00000000      0x391 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_line_str
+                0x00000000      0x21f CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .debug_frame   0x00000000       0xa0 CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .text.timeTask_getTimestamp
+                0x00000000       0x2e CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .text.timeTask_getDuration
+                0x00000000       0x48 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .bss.path      0x00000000        0x2 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .text.cell_to_point
+                0x00000000       0xa0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .text.raw_to_distanceL
+                0x00000000      0x13e CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .text.raw_to_distanceR
+                0x00000000      0x13e CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .text.compute_orientation_angle
+                0x00000000      0x268 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .rodata.tableR
+                0x00000000       0x60 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .rodata.tableL
+                0x00000000       0x60 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .bss.currentCell
+                0x00000000        0x4 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .text          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .data          0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .text.searchInit
+                0x00000000       0x16 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .text.countWalls
+                0x00000000       0x1e CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .text.startSearch
+                0x00000000        0x8 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .text.stopSearch
+                0x00000000        0x6 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(cmpsf2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(cmpsf2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(cmpsf2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixsfsi.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixsfsi.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixsfsi.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fma.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fma.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fma.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_cmp.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_cmp.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_cmp.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powser.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powser.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powser.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(gesf2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(gesf2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(gesf2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(inverse.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(inverse.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(inverse.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(ldexp.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(ldexp.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(ldexp.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3x.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3x.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3x.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sqrt.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sqrt.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sqrt.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(square.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(square.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(square.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_mpack.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_mpack.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_mpack.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_norm2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_norm2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_norm2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_rempio2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_rempio2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_rempio2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powsodd.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powsodd.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powsodd.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_truncdfsf2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_truncdfsf2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_truncdfsf2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_floatsidf.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_floatsidf.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_floatsidf.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_extendsfdf2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_extendsfdf2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_extendsfdf2.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_mul.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_mul.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_mul.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_div.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_div.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_div.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_cos.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_cos.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_cos.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.mul
+                0x00000000       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_muluhisi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_float.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_float.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_float.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cos.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cos.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cos.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_abscmp_msb_ge.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_abscmp_msb_ge.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_abscmp_msb_ge.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_const_pi.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_const_pi.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_const_pi.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_classify.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_classify.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_classify.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_cmp_mant.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_cmp_mant.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_cmp_mant.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_P.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_P.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_P.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_ddd.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_ddd.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_ddd.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.mul
+                0x00000000       0x1e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_umulhisi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_square.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_square.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_square.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Iadd.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Iadd.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Iadd.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Isub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Isub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Isub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Imul.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Imul.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Imul.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_IRsub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_IRsub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_IRsub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_horner.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_horner.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_horner.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_mul_mant.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_mul_mant.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_mul_mant.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_mant.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_mant.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_mant.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_load.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_load.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_load.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store_expo.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store_expo.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store_expo.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_div.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_div.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_div.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_madd_msub.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_madd_msub.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_madd_msub.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr_mant_lsbs.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr_mant_lsbs.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr_mant_lsbs.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clz.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clz.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clz.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(malloc.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(memcpy.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(memcpy.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(memcpy.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf_p.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf_p.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf_p.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen_P.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen_P.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen_P.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(fputc.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(fputc.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(fputc.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(ultoa_invert.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(ultoa_invert.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(ultoa_invert.o)
+ .text          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .data          0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .bss           0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00020000         xr
+data             0x00800200         0x00002000         rw!x
+eeprom           0x00810000         0x00001000         rw!x
+fuse             0x00820000         0x00000003         rw!x
+lock             0x00830000         0x00000400         rw!x
+signature        0x00840000         0x00000400         rw!x
+user_signatures  0x00850000         0x00000400         rw!x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800200
+LOAD C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/io/i2c/i2c.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/tools/remoteDataProcessing/remoteDataProcessing.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+LOAD CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+LOAD C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a
+START GROUP
+LOAD C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a
+LOAD C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a
+LOAD C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a
+LOAD C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libatmega1280.a
+END GROUP
+                [0x00000000]                      __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00020000]                      __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x00800200]                      __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800100
+                [0x00002000]                      __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xff00
+                [0x00001000]                      __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                      __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                        __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                        __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                        __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x622a
+ *(.vectors)
+ .vectors       0x00000000       0xe4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x000000e4                        . = ALIGN (0x2)
+                0x000000e4                        __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x000000e4        0x0 linker stubs
+ *(.trampolines*)
+                0x000000e4                        __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem.*)
+ .progmem.data.__c.0
+                0x000000e4       0x2d CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.1
+                0x00000111       0x14 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.2
+                0x00000125       0x33 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.3
+                0x00000158       0x18 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.4
+                0x00000170        0xf CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.5
+                0x0000017f       0x10 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.6
+                0x0000018f       0x11 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.7
+                0x000001a0       0x12 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.8
+                0x000001b2       0x2b CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.9
+                0x000001dd       0x33 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .progmem.data.__c.6
+                0x00000210        0x7 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .progmem.data.__f7_const_pi_low_P
+                0x00000217        0xa C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .progmem.data.coeff_cos
+                0x00000221       0x50 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .progmem.data.coeff_sin
+                0x00000271       0x46 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .progmem.data.__f7_const_pi_P
+                0x000002b7        0xa C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_const_pi.o)
+                0x000002b7                __f7_const_pi_P
+                0x000002c2                        . = ALIGN (0x2)
+ *fill*         0x000002c1        0x1 
+ *(.lowtext)
+ *(.lowtext*)
+                0x000002c2                        __ctors_start = .
+ *(.ctors)
+                0x000002c2                        __ctors_end = .
+                0x000002c2                        __dtors_start = .
+ *(.dtors)
+                0x000002c2                        __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x000002c2        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+                0x000002c2                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x000002c2        0xc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ *(.init2)
+ *(.init3)
+ .init3         0x000002ce        0x2 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+                0x000002ce                init_GPIOR0
+ *(.init3)
+ *(.init4)
+ .init4         0x000002d0       0x1a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_copy_data.o)
+                0x000002d0                __do_copy_data
+ .init4         0x000002ea       0x10 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clear_bss.o)
+                0x000002ea                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000002fa        0x8 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ *(.init9)
+ *(.text)
+ .text          0x00000302        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+                0x00000302                __vector_38
+                0x00000302                __vector_22
+                0x00000302                __vector_28
+                0x00000302                __vector_1
+                0x00000302                __vector_32
+                0x00000302                __vector_34
+                0x00000302                __vector_24
+                0x00000302                __vector_12
+                0x00000302                __vector_55
+                0x00000302                __vector_46
+                0x00000302                __bad_interrupt
+                0x00000302                __vector_6
+                0x00000302                __vector_31
+                0x00000302                __vector_35
+                0x00000302                __vector_39
+                0x00000302                __vector_3
+                0x00000302                __vector_23
+                0x00000302                __vector_30
+                0x00000302                __vector_45
+                0x00000302                __vector_25
+                0x00000302                __vector_54
+                0x00000302                __vector_13
+                0x00000302                __vector_17
+                0x00000302                __vector_19
+                0x00000302                __vector_56
+                0x00000302                __vector_7
+                0x00000302                __vector_49
+                0x00000302                __vector_41
+                0x00000302                __vector_43
+                0x00000302                __vector_27
+                0x00000302                __vector_5
+                0x00000302                __vector_33
+                0x00000302                __vector_52
+                0x00000302                __vector_4
+                0x00000302                __vector_44
+                0x00000302                __vector_51
+                0x00000302                __vector_2
+                0x00000302                __vector_21
+                0x00000302                __vector_15
+                0x00000302                __vector_40
+                0x00000302                __vector_8
+                0x00000302                __vector_26
+                0x00000302                __vector_48
+                0x00000302                __vector_14
+                0x00000302                __vector_53
+                0x00000302                __vector_50
+                0x00000302                __vector_16
+                0x00000302                __vector_18
+                0x00000302                __vector_20
+                0x00000302                __vector_42
+ .text          0x00000306       0x9a CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+                0x00000306                __vector_29
+ .text          0x000003a0       0x78 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+                0x000003a0                __vector_36
+                0x000003de                __vector_37
+ .text          0x00000418       0x6c CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+                0x00000418                __vector_47
+                0x00000484                        . = ALIGN (0x2)
+ *(.text.*)
+ .text.readPackets
+                0x00000484      0x15c CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .text.communication_init
+                0x000005e0       0x10 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                0x000005e0                communication_init
+ .text.communication_setCallback
+                0x000005f0       0x12 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                0x000005f0                communication_setCallback
+ .text.communication_writePacket
+                0x00000602       0xec CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                0x00000602                communication_writePacket
+ .text.communication_log
+                0x000006ee       0x68 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                0x000006ee                communication_log
+ .text.communication_log_P
+                0x00000756       0x68 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                0x00000756                communication_log_P
+ .text.communication_readPackets
+                0x000007be        0xa CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                0x000007be                communication_readPackets
+ .text.ADC_init
+                0x000007c8       0xac CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+                0x000007c8                ADC_init
+ .text.ADC_getFilteredValue
+                0x00000874       0x3a CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+                0x00000874                ADC_getFilteredValue
+ .text.uart_write1
+                0x000008ae       0x24 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x000008ae                uart_write1
+ .text.uart_read1
+                0x000008d2       0x24 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x000008d2                uart_read1
+ .text.uart_available1
+                0x000008f6       0x12 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x000008f6                uart_available1
+ .text.uart_init
+                0x00000908       0x26 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x00000908                uart_init
+ .text.Motor_init
+                0x0000092e       0x98 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+                0x0000092e                Motor_init
+ .text.Motor_setPWM
+                0x000009c6       0x70 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+                0x000009c6                Motor_setPWM
+ .text.Motor_stopAll
+                0x00000a36       0x2c CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+                0x00000a36                Motor_stopAll
+ .text.commPathFollowerParameters
+                0x00000a62       0x82 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000a62                commPathFollowerParameters
+ .text.setPath  0x00000ae4      0x1ae CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .text.commPathFollower
+                0x00000c92      0x122 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000c92                commPathFollower
+ .text.pathFollower_init
+                0x00000db4       0x10 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000db4                pathFollower_init
+ .text.pathFollower_setNewPath
+                0x00000dc4        0xa CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000dc4                pathFollower_setNewPath
+ .text.pathFollower_clearPath
+                0x00000dce       0x46 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000dce                pathFollower_clearPath
+ .text.pathFollower_command
+                0x00000e14       0x4a CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000e14                pathFollower_command
+ .text.pathFollower_update
+                0x00000e5e     0x1130 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00000e5e                pathFollower_update
+ .text.pathFollower_getStatus
+                0x00001f8e        0x6 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00001f8e                pathFollower_getStatus
+ .text.pathFollower_getExtStatus
+                0x00001f94        0x6 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00001f94                pathFollower_getExtStatus
+ .text.pathFollower_setLookaheadDistance
+                0x00001f9a       0x48 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00001f9a                pathFollower_setLookaheadDistance
+ .text.pathFollower_setSegmentLimit
+                0x00001fe2        0x6 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                0x00001fe2                pathFollower_setSegmentLimit
+ .text.labyrinth_init
+                0x00001fe8       0x1a CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+                0x00001fe8                labyrinth_init
+ .text.labyrinth_getCellIndex
+                0x00002002       0x12 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+                0x00002002                labyrinth_getCellIndex
+ .text.labyrinth_getWalls
+                0x00002014       0xfa CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+                0x00002014                labyrinth_getWalls
+ .text.labyrinth_setWalls
+                0x0000210e      0x13c CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+                0x0000210e                labyrinth_setWalls
+ .text.labyrinth_getAllWalls
+                0x0000224a        0x6 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+                0x0000224a                labyrinth_getAllWalls
+ .text.timeTask_init
+                0x00002250       0x44 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+                0x00002250                timeTask_init
+ .text.__vector_default
+                0x00002294       0x2c CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+                0x00002294                __vector_default
+ .text.commDebug
+                0x000022c0       0x20 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .text.pathCallback
+                0x000022e0       0xd0 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x000022e0                pathCallback
+ .text.poseCallback
+                0x000023b0       0x3a CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x000023b0                poseCallback
+ .text.commUserCommand
+                0x000023ea       0x3c CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .text.startup.main
+                0x00002426      0x24e CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x00002426                main
+ .text.__vector_11
+                0x00002674       0xb2 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x00002674                __vector_11
+ .text.__vector_9
+                0x00002726       0x4e CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x00002726                __vector_9
+ .text.__vector_10
+                0x00002774       0x4e CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x00002774                __vector_10
+ .text.ISR_init
+                0x000027c2       0x64 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x000027c2                ISR_init
+ .text.left_encoder
+                0x00002826      0x106 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x00002826                left_encoder
+ .text.right_encoder
+                0x0000292c       0xbc CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x0000292c                right_encoder
+ .text.update_pose
+                0x000029e8      0x5f8 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+                0x000029e8                update_pose
+ .text.drivelogic_update
+                0x00002fe0      0x102 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+                0x00002fe0                drivelogic_update
+ .text.commDriveCommand
+                0x000030e2       0x86 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+                0x000030e2                commDriveCommand
+ .text.followCarrotControl
+                0x00003168      0x3c0 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+                0x00003168                followCarrotControl
+ .text.PathLogic_update
+                0x00003528       0x38 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+                0x00003528                PathLogic_update
+ .text.getCellCoordinates
+                0x00003560       0x8e CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x00003560                getCellCoordinates
+ .text.pathsetter
+                0x000035ee      0x2e6 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x000035ee                pathsetter
+ .text.adjustOrientation
+                0x000038d4      0x20a CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x000038d4                adjustOrientation
+ .text.setWalls
+                0x00003ade      0x230 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x00003ade                setWalls
+ .text.driveOneCell
+                0x00003d0e        0xc CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x00003d0e                driveOneCell
+ .text.labyrinthLogicUpdate
+                0x00003d1a       0x1a CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x00003d1a                labyrinthLogicUpdate
+ .text.markOrigin
+                0x00003d34       0xa4 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+                0x00003d34                markOrigin
+ .text.search   0x00003dd8      0x3da CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+                0x00003dd8                search
+ .text.avr-libc.fplib
+                0x000041b2        0xa C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3.o)
+                0x000041b2                __subsf3
+                0x000041b4                __addsf3
+ .text.avr-libc.fplib
+                0x000041bc       0xc0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(addsf3x.o)
+                0x000041d6                __addsf3x
+ .text.avr-libc.fplib
+                0x0000427c       0x74 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan2.o)
+                0x0000429a                atan2f
+                0x0000429a                atan2
+ .text.avr-libc.fplib
+                0x000042f0       0x52 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o)
+                0x000042f0                atanf
+                0x000042f0                atan
+ .text.avr-libc.fplib
+                0x00004342        0x8 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(cmpsf2.o)
+                0x00004342                __nesf2
+                0x00004342                __eqsf2
+                0x00004342                __cmpsf2
+                0x00004342                __ltsf2
+                0x00004342                __lesf2
+ .text.avr-libc.fplib
+                0x0000434a        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3.o)
+                0x0000434a                __divsf3
+ .text.avr-libc.fplib
+                0x0000434e       0xcc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(divsf3x.o)
+                0x00004364                __divsf3x
+                0x00004368                __divsf3_pse
+ .text.avr-libc.fplib
+                0x0000441a        0xa C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixsfsi.o)
+                0x0000441a                __fixsfsi
+ .text.avr-libc.fplib
+                0x00004424       0x58 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fixunssfsi.o)
+                0x00004424                __fixunssfsi
+ .text.avr-libc.fplib
+                0x0000447c       0x7a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(floatsisf.o)
+                0x0000447c                __floatunsisf
+                0x00004480                __floatsisf
+ .text.avr-libc.fplib
+                0x000044f6        0xc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fma.o)
+                0x000044f6                fmaf
+                0x000044f6                fma
+ .text.avr-libc.fplib
+                0x00004502       0x48 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_cmp.o)
+                0x00004502                __fp_cmp
+ .text.avr-libc.fplib
+                0x0000454a        0xc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_inf.o)
+                0x0000454a                __fp_inf
+ .text.avr-libc.fplib
+                0x00004556        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_nan.o)
+                0x00004556                __fp_nan
+ .text.avr-libc.fplib
+                0x0000455c       0x4c C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powser.o)
+                0x0000455c                __fp_powser
+ .text.avr-libc.fplib
+                0x000045a8        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscA.o)
+                0x000045a8                __fp_pscA
+ .text.avr-libc.fplib
+                0x000045b6        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_pscB.o)
+                0x000045b6                __fp_pscB
+ .text.avr-libc.fplib
+                0x000045c4       0x22 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_round.o)
+                0x000045c4                __fp_round
+ .text.avr-libc.fplib
+                0x000045e6       0x44 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_split3.o)
+                0x000045e6                __fp_split3
+                0x000045f6                __fp_splitA
+ .text.avr-libc.fplib
+                0x0000462a        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_zero.o)
+                0x0000462a                __fp_zero
+                0x0000462c                __fp_szero
+ .text.avr-libc.fplib
+                0x00004638        0x8 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(gesf2.o)
+                0x00004638                __gesf2
+                0x00004638                __gtsf2
+ .text.avr-libc.fplib
+                0x00004640       0xc2 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(hypot.o)
+                0x00004652                hypot
+                0x00004652                hypotf
+ .text.avr-libc.fplib
+                0x00004702        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(inverse.o)
+                0x00004702                __inversef
+ .text.avr-libc.fplib
+                0x00004710       0x6c C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(ldexp.o)
+                0x00004714                ldexp
+                0x00004714                ldexpf
+ .text.avr-libc.fplib
+                0x0000477c        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3.o)
+                0x0000477c                __mulsf3
+ .text.avr-libc.fplib
+                0x00004780       0xc2 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(mulsf3x.o)
+                0x00004794                __mulsf3x
+                0x00004798                __mulsf3_pse
+ .text.avr-libc.fplib
+                0x00004842        0xc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sin.o)
+                0x00004842                sinf
+                0x00004842                sin
+ .text.avr-libc.fplib
+                0x0000484e       0x84 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(sqrt.o)
+                0x00004856                sqrtf
+                0x00004856                sqrt
+ .text.avr-libc.fplib
+                0x000048d2        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(square.o)
+                0x000048d2                squaref
+                0x000048d2                square
+ .text.avr-libc.fplib
+                0x000048d8       0x1c C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_mpack.o)
+                0x000048d8                __fp_mpack
+                0x000048dc                __fp_mpack_finite
+ .text.avr-libc.fplib
+                0x000048f4        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_norm2.o)
+                0x000048f4                __fp_norm2
+ .text.avr-libc.fplib
+                0x00004902       0x50 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_rempio2.o)
+                0x00004904                __fp_rempio2
+ .text.avr-libc.fplib
+                0x00004952       0x24 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o)
+                0x00004952                __fp_sinus
+ .text.avr-libc.fplib
+                0x00004976       0x26 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_powsodd.o)
+                0x00004976                __fp_powsodd
+ .text.libf7.asm.__truncdfsf2
+                0x0000499c        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_truncdfsf2.o)
+                0x0000499c                __truncdfsf2
+ .text.libf7.asm.__floatsidf
+                0x000049a2        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_floatsidf.o)
+                0x000049a2                __floatsidf
+ .text.libf7.asm.__extendsfdf2
+                0x000049a8        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_extendsfdf2.o)
+                0x000049a8                __extendsfdf2
+ .text.libf7.asm.__adddf3
+                0x000049ae        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_add.o)
+                0x000049ae                __add
+                0x000049ae                __adddf3
+ .text.libf7.asm.__subdf3
+                0x000049b4        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sub.o)
+                0x000049b4                __subdf3
+                0x000049b4                __sub
+ .text.libf7.asm.__muldf3
+                0x000049ba        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_mul.o)
+                0x000049ba                __mul
+                0x000049ba                __muldf3
+ .text.libf7.asm.__divdf3
+                0x000049c0        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_div.o)
+                0x000049c0                __div
+                0x000049c0                __divdf3
+ .text.libf7.asm.__sin
+                0x000049c6        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_sin.o)
+                0x000049c6                __sin
+                0x000049c6                sinl
+ .text.libf7.asm.__cos
+                0x000049cc        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_D_cos.o)
+                0x000049cc                __cos
+                0x000049cc                cosl
+ .text.__f7_set_s32
+                0x000049d2       0x24 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o)
+                0x000049d2                __f7_floatsidf
+                0x000049d2                __f7_set_s32
+ .text.__f7_set_u32
+                0x000049f6       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o)
+                0x000049f6                __f7_floatunsidf
+                0x000049f6                __f7_set_u32
+ .text.__f7_add
+                0x00004a0c        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o)
+                0x00004a0c                __f7_add
+ .text.__f7_sub
+                0x00004a10        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sub.o)
+                0x00004a10                __f7_sub
+ .text.__f7_mul
+                0x00004a14        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o)
+                0x00004a14                __f7_mul
+ .text.__f7_div
+                0x00004a18        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o)
+                0x00004a18                __f7_div
+ .text.__f7_set_float
+                0x00004a1c       0x6e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_float.o)
+                0x00004a1c                __f7_extendsfdf2
+                0x00004a1c                __f7_set_float
+ .text.__f7_get_float
+                0x00004a8a       0x96 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o)
+                0x00004a8a                __f7_get_float
+                0x00004a8a                __f7_truncdfsf2
+ .text.__f7_sin
+                0x00004b20        0x8 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o)
+                0x00004b20                __f7_sin
+ .text.__f7_cos
+                0x00004b28        0xa C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cos.o)
+                0x00004b28                __f7_cos
+ .text.__f7_sincos
+                0x00004b32      0x270 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+                0x00004b32                __f7_sincos
+ .text.__f7_abscmp_msb_ge
+                0x00004da2       0x24 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_abscmp_msb_ge.o)
+                0x00004da2                __f7_abscmp_msb_ge
+ .text.__f7_cmp
+                0x00004dc6        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o)
+                0x00004dc6                __f7_cmp
+ .text.cmp_u8   0x00004dca        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+ .text.__f7_cmp_unordered
+                0x00004dd8       0x78 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+                0x00004dd8                __f7_cmp_unordered
+ .text.libf7.asm.classify
+                0x00004e50       0x1a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_classify.o)
+                0x00004e50                __f7_classify_asm
+ .text.libf7.asm.clr
+                0x00004e6a       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr.o)
+                0x00004e6a                __f7_clr_asm
+ .text.libf7.asm.cmp_mant
+                0x00004e80       0x3a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_cmp_mant.o)
+                0x00004e80                __f7_cmp_mant_asm
+ .text.libf7.asm.copy
+                0x00004eba       0x1a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy.o)
+                0x00004eba                __f7_copy_asm
+ .text.libf7.asm.copy_P
+                0x00004ed4       0x14 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_P.o)
+                0x00004ed4                __f7_copy_P_asm
+ .text.libf7.asm.normalize
+                0x00004ee8       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize.o)
+                0x00004ee8                __f7_normalize_asm
+ .text.libf7.asm.call_dd
+                0x00004efe       0x4e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_dd.o)
+                0x00004efe                __f7_call_dd_asm
+                0x00004f00                __f7_call_xd_asm
+                0x00004f02                __f7_call_ddx_asm
+                0x00004f04                __f7_call_dx_asm
+ .text.libf7.asm.call_ddd
+                0x00004f4c       0x5a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_call_ddd.o)
+                0x00004f4c                __f7_call_ddd_asm
+                0x00004f4e                __f7_call_xdd_asm
+ .text.libgcc.prologue
+                0x00004fa6       0x38 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_prologue.o)
+                0x00004fa6                __prologue_saves__
+ .text.libgcc.prologue
+                0x00004fde       0x36 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_epilogue.o)
+                0x00004fde                __epilogue_restores__
+ .text.__f7_msub
+                0x00005014        0xa C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o)
+                0x00005014                __f7_msub
+ .text.__f7_addsub
+                0x0000501e       0xe6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o)
+                0x0000501e                __f7_addsub
+ .text.__f7_mulx
+                0x00005104       0x70 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o)
+                0x00005104                __f7_mulx
+ .text.__f7_square
+                0x00005174        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_square.o)
+                0x00005174                __f7_square
+ .text.__f7_divx
+                0x00005178       0xae C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o)
+                0x00005178                __f7_divx
+ .text.__f7_Iadd
+                0x00005226        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Iadd.o)
+                0x00005226                __f7_Iadd
+ .text.__f7_Isub
+                0x0000522c        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Isub.o)
+                0x0000522c                __f7_Isub
+ .text.__f7_Imul
+                0x00005232        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Imul.o)
+                0x00005232                __f7_Imul
+ .text.__f7_IRsub
+                0x00005238        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_IRsub.o)
+                0x00005238                __f7_IRsub
+ .text.__f7_get_double
+                0x0000523c       0xbe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o)
+                0x0000523c                __f7_get_double
+ .text.__f7_set_double_impl
+                0x000052fa       0x86 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o)
+                0x000052fa                __f7_set_double_impl
+ .text.__f7_floor
+                0x00005380        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o)
+                0x00005380                __f7_floor
+ .text.__f7_horner
+                0x00005384       0x64 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_horner.o)
+                0x00005384                __f7_horner
+ .text.libf7.asm.mul_mant
+                0x000053e8      0x128 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_mul_mant.o)
+                0x000053e8                __f7_mul_mant_asm
+ .text.libf7.asm.copy_mant
+                0x00005510       0x1e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_copy_mant.o)
+                0x00005510                __f7_copy_mant_asm
+ .text.libf7.asm.addsub_mant_scaled
+                0x0000552e       0x4c C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+                0x0000552e                __f7_addsub_mant_scaled_asm
+ .text.libf7.asm.lshrdi3
+                0x0000557a       0x28 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+                0x0000557a                __f7_lshrdi3_asm
+ .text.libf7.asm.ashldi3
+                0x000055a2       0x28 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_addsub_mant_scaled.o)
+                0x000055a2                __f7_ashldi3_asm
+ .text.libf7.asm.load_mant.with_flags
+                0x000055ca       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_load.o)
+                0x000055ca                __f7_load_mant.with_flags_asm
+                0x000055ce                __f7_load_mant.clr_flags_asm
+                0x000055ce                __f7_load_mant.clr_CA_asm
+                0x000055d0                __f7_load_mant_asm
+ .text.libf7.asm.normalize_with_carry
+                0x000055e0       0x64 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_normalize_with_carry.o)
+                0x000055e0                __f7_normalize_with_carry_asm
+                0x00005618                __f7_normalize.store_with_flags_asm
+                0x0000561c                __f7_normalize.round.store_with_flags_asm
+                0x0000561e                __f7_normalize.maybe_round.store_with_flags_asm
+ .text.libf7.asm.store_expo
+                0x00005644       0x24 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store_expo.o)
+                0x00005644                __f7_store_expo_asm
+ .text.libf7.asm.div
+                0x00005668       0x8c C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_div.o)
+                0x00005668                __f7_div_asm
+ .text.libgcc.builtins
+                0x000056f4       0x32 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashldi3.o)
+                0x000056f4                __ashldi3
+ .text.libgcc.builtins
+                0x00005726       0x3a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_ashrdi3.o)
+                0x00005726                __ashrdi3
+                0x0000572a                __lshrdi3
+ .text.libgcc   0x00005760       0x12 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3.o)
+                0x00005760                __adddi3
+ .text.libgcc   0x00005772       0x18 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_adddi3_s8.o)
+                0x00005772                __adddi3_s8
+ .text.libgcc   0x0000578a       0x12 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_subdi3.o)
+                0x0000578a                __subdi3
+ .text.libgcc   0x0000579c       0x18 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_cmpdi2_s8.o)
+                0x0000579c                __cmpdi2_s8
+ .text.libgcc.fixed
+                0x000057b4        0xe C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_clr_8.o)
+                0x000057b4                __usneguta2
+                0x000057b4                __usneguda2
+                0x000057b4                __clr_8
+                0x000057b4                __usnegudq2
+                0x000057b6                __sbc_8
+ .text.__f7_madd_msub
+                0x000057c2       0x5e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_madd_msub.o)
+                0x000057c2                __f7_madd_msub
+ .text.__f7_truncx
+                0x00005820       0xbc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o)
+                0x00005820                __f7_truncx
+ .text.libf7.asm.clr_mant_lsbs
+                0x000058dc       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clr_mant_lsbs.o)
+                0x000058dc                __f7_clr_mant_lsbs_asm
+ .text.libf7.asm.store_mant.with_flags
+                0x000058f2       0x12 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_store.o)
+                0x000058f2                __f7_store_mant.with_flags_asm
+                0x000058f4                __f7_store_mant_asm
+ .text.libf7.asm.clzdi2
+                0x00005904       0x42 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_asm_clz.o)
+                0x00005904                __f7_clzdi2_asm
+ .text.avr-libc
+                0x00005946      0x23a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(malloc.o)
+                0x00005946                malloc
+                0x00005a6a                free
+ .text.avr-libc
+                0x00005b80       0x12 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(memcpy.o)
+                0x00005b80                memcpy
+ .text.avr-libc
+                0x00005b92       0x72 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o)
+                0x00005b92                vsnprintf
+ .text.avr-libc
+                0x00005c04       0x72 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf_p.o)
+                0x00005c04                vsnprintf_P
+ .text.avr-libc
+                0x00005c76      0x40c C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o)
+                0x00005c76                vfprintf
+ .text.avr-libc
+                0x00006082       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen_P.o)
+                0x00006082                strnlen_P
+ .text.avr-libc
+                0x00006098       0x16 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(strnlen.o)
+                0x00006098                strnlen
+ .text.avr-libc
+                0x000060ae       0x60 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(fputc.o)
+                0x000060ae                fputc
+ .text.avr-libc
+                0x0000610e       0xbc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(ultoa_invert.o)
+                0x0000610e                __ultoa_invert
+ .text.libgcc.div
+                0x000061ca       0x10 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_negsi2.o)
+                0x000061ca                __negsi2
+                0x000061da                        . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x000061da        0x0 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+                0x000061da                _exit
+                0x000061da                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x000061da        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(_exit.o)
+ *(.fini0)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx.*)
+ .progmemx.gcc_fplib.atan
+                0x000061de       0x2d C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(atan.o)
+ .progmemx.gcc_fplib.sinus
+                0x0000620b       0x1e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libm.a(fp_sinus.o)
+                0x0000622a                        . = ALIGN (0x2)
+ *fill*         0x00006229        0x1 
+ *(.jumptables)
+ *(.jumptables*)
+                0x0000622a                        _etext = .
+
+.data           0x00800200       0x9c load address 0x0000622a
+                0x00800200                        PROVIDE (__data_start = .)
+ *(.data)
+ .data          0x00800200        0x6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(malloc.o)
+                0x00800200                __malloc_heap_end
+                0x00800202                __malloc_heap_start
+                0x00800204                __malloc_margin
+ *(.data*)
+ .data.curSeg   0x00800206        0x2 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .data.pathFollower_segmentLimit
+                0x00800208        0x1 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .data.pathFollower_lookaheadDistance
+                0x00800209        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .data.timeTask_uptime
+                0x0080020d        0x4 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+                0x0080020d                timeTask_uptime
+ .data.lastPins.1
+                0x00800211        0x1 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .data.labyrinthMode
+                0x00800212        0x1 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x00800212                labyrinthMode
+ .data.pose     0x00800213        0xc CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+                0x00800213                pose
+ .data.isSearching
+                0x0080021f        0x1 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+                0x0080021f                isSearching
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.pathFollower_update.str1.1
+                0x00800220       0x7c CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+                                 0x20 (size before relaxing)
+ .rodata.commDebug.str1.1
+                0x0080029c       0x12 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .rodata.pathCallback.str1.1
+                0x0080029c       0x17 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .rodata.pathsetter.str1.1
+                0x0080029c       0x2a CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .rodata.search.str1.1
+                0x0080029c        0x9 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ *(.gnu.linkonce.r*)
+                0x008002c6                        . = ALIGN (0x2)
+                0x0080029c                        _edata = .
+                0x0080029c                        PROVIDE (__data_end = .)
+
+.bss            0x0080029c      0x756
+                0x0080029c                        PROVIDE (__bss_start = .)
+ *(.bss)
+ .bss           0x0080029c        0x4 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(malloc.o)
+                0x0080029c                __flp
+                0x0080029e                __brkval
+ *(.bss*)
+ .bss.errors    0x008002a0        0x1 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss.inChksum  0x008002a1        0x1 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss.isESC     0x008002a2        0x1 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss.inBufLen  0x008002a3        0x2 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss.inBuf     0x008002a5      0x400 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss.communication_ChannelReceivers
+                0x008006a5       0x20 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .bss.ADC_currentChannel
+                0x008006c5        0x2 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+                0x008006c5                ADC_currentChannel
+ .bss.ADC_channels
+                0x008006c7       0x48 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+                0x008006c7                ADC_channels
+ .bss.uart1_TX_buf
+                0x0080070f      0x100 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x0080070f                uart1_TX_buf
+ .bss.uart1_RX_buf
+                0x0080080f       0x80 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x0080080f                uart1_RX_buf
+ .bss.uart1     0x0080088f        0x5 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+                0x0080088f                uart1
+ .bss.relL      0x00800894        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.nextSegLen
+                0x00800898        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.nextSegLenSq
+                0x0080089c        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.nextSegVec
+                0x008008a0        0x8 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.nextSegEnd
+                0x008008a8        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.curSegLen
+                0x008008ac        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.curSegLenSq
+                0x008008b0        0x4 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.curSegVec
+                0x008008b4        0x8 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.initialized
+                0x008008bc        0x1 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.pathLength
+                0x008008bd        0x1 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.path      0x008008be        0x2 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.pathFollower_callback
+                0x008008c0        0x2 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.pathFollower_extStatus
+                0x008008c2        0x5 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.pathFollower_status
+                0x008008c7       0x11 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .bss.labyrinthWalls
+                0x008008d8       0x10 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .bss.timeTask_time_ms
+                0x008008e8        0x4 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+                0x008008e8                timeTask_time_ms
+ .bss.pressed.0
+                0x008008ec        0x1 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .bss.POSE_TASK.2
+                0x008008ed        0x2 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .bss.TELEMETRY_TASK.3
+                0x008008ef        0x2 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .bss.LED_TASK.4
+                0x008008f1        0x2 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .bss.every10s.5
+                0x008008f3        0x2 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .bss.prevState
+                0x008008f5        0x1 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x008008f5                prevState
+ .bss.bump      0x008008f6        0x4 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x008008f6                bump
+ .bss.state     0x008008fa        0x1 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+                0x008008fa                state
+ .bss.total_distance_ticks
+                0x008008fb        0x4 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x008008fb                total_distance_ticks
+ .bss.ink2      0x008008ff        0x4 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x008008ff                ink2
+ .bss.ink1      0x00800903        0x4 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x00800903                ink1
+ .bss.encoder2_lastState
+                0x00800907        0x1 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x00800907                encoder2_lastState
+ .bss.encoder1_lastState
+                0x00800908        0x1 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x00800908                encoder1_lastState
+ .bss.encoder2_dir
+                0x00800909        0x1 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x00800909                encoder2_dir
+ .bss.encoder1_dir
+                0x0080090a        0x1 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+                0x0080090a                encoder1_dir
+ .bss.last_ts.0
+                0x0080090b        0x4 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .bss.last_ink2.1
+                0x0080090f        0x4 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .bss.last_ink1.2
+                0x00800913        0x4 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .bss.driveStartTime
+                0x00800917        0x2 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+                0x00800917                driveStartTime
+ .bss.driveActive
+                0x00800919        0x1 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+                0x00800919                driveActive
+ .bss.v_ramp    0x0080091a        0x4 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+                0x0080091a                v_ramp
+ .bss.lookaheadPoint
+                0x0080091e        0x8 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+                0x0080091e                lookaheadPoint
+ .bss.goalPoint
+                0x00800926        0x4 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+                0x00800926                goalPoint
+ .bss.hasSet    0x0080092a        0x1 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x0080092a                hasSet
+ .bss.goalDir   0x0080092b        0x1 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x0080092b                goalDir
+ .bss.orientating
+                0x0080092c        0x1 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x0080092c                orientating
+ .bss.dir       0x0080092d        0x1 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+                0x0080092d                dir
+ .bss.cellMarking
+                0x0080092e       0xc4 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+                0x0080092e                cellMarking
+ *(COMMON)
+                0x008009f2                        PROVIDE (__bss_end = .)
+                0x0000622a                        __data_load_start = LOADADDR (.data)
+                0x000062c6                        __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x008009f2        0x0
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x008009f2                        _end = .
+                0x008009f2                        PROVIDE (__heap_start = .)
+                0x00000000                        __flmap_init_label = DEFINED (__flmap_noinit_start)?__flmap_noinit_start:0x0
+                0x00000000                        __flmap = DEFINED (__flmap)?__flmap:0x0
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                        __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x5c
+ *(.comment)
+ .comment       0x00000000       0x5c CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .comment       0x0000005c       0x30 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_s32.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_u32.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_add.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sub.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mul.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_div.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_float.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_float.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sin.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cos.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_sincos.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_abscmp_msb_ge.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_cmp_unordered.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_const_pi.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_msub.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_addsub.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_mulx.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_square.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_divx.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Iadd.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Isub.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_Imul.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_IRsub.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_get_double.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_set_double.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_floor.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_horner.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_madd_msub.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr51\libgcc.a(f7_c_truncx.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(malloc.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vsnprintf_p.o)
+ .comment       0x0000005c       0x2e C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(vfprintf_std.o)
+ .comment       0x0000005c       0x30 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51\libc.a(fputc.o)
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x40 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x490
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x60 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_aranges
+                0x00000060       0x40 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_aranges
+                0x000000a0       0x20 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .debug_aranges
+                0x000000c0       0x58 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_aranges
+                0x00000118       0x20 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .debug_aranges
+                0x00000138       0x50 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_aranges
+                0x00000188       0x98 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_aranges
+                0x00000220       0x50 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_aranges
+                0x00000270       0x38 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_aranges
+                0x000002a8       0x20 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .debug_aranges
+                0x000002c8       0x20 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_aranges
+                0x000002e8       0x58 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_aranges
+                0x00000340       0x30 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_aranges
+                0x00000370       0x20 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_aranges
+                0x00000390       0x28 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_aranges
+                0x000003b8       0x28 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_aranges
+                0x000003e0       0x68 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_aranges
+                0x00000448       0x48 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x80f8
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0xbbc C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ .debug_info    0x00000bbc      0x817 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_info    0x000013d3      0x41d CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_info    0x000017f0       0x25 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .debug_info    0x00001815      0x3e6 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_info    0x00001bfb       0x24 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .debug_info    0x00001c1f      0x32f CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_info    0x00001f4e     0x1659 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_info    0x000035a7      0x71a CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_info    0x00003cc1      0x2b4 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_info    0x00003f75       0x24 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .debug_info    0x00003f99      0x11e CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_info    0x000040b7      0xfac CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_info    0x00005063      0x3ff CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_info    0x00005462      0x6f3 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_info    0x00005b55      0x512 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_info    0x00006067      0x70b CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_info    0x00006772     0x143b CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_info    0x00007bad      0x54b CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_abbrev   0x00000000     0x3140
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0xb1a C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ .debug_abbrev  0x00000b1a      0x268 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_abbrev  0x00000d82      0x1fb CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_abbrev  0x00000f7d       0x14 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .debug_abbrev  0x00000f91      0x1fd CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_abbrev  0x0000118e       0x14 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .debug_abbrev  0x000011a2      0x17a CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_abbrev  0x0000131c      0x436 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_abbrev  0x00001752      0x2ae CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_abbrev  0x00001a00      0x19f CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_abbrev  0x00001b9f       0x14 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .debug_abbrev  0x00001bb3       0xe5 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_abbrev  0x00001c98      0x45e CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_abbrev  0x000020f6      0x15a CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_abbrev  0x00002250      0x28a CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_abbrev  0x000024da      0x22a CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_abbrev  0x00002704      0x24e CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_abbrev  0x00002952      0x4ca CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_abbrev  0x00002e1c      0x324 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_line     0x00000000     0x7a9c
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000       0x1d C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ .debug_line    0x0000001d      0x9da CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_line    0x000009f7      0x4db CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_line    0x00000ed2      0x1e2 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .debug_line    0x000010b4      0x305 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_line    0x000013b9       0x51 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .debug_line    0x0000140a      0x52c CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_line    0x00001936     0x1872 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_line    0x000031a8      0x671 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_line    0x00003819      0x30b CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_line    0x00003b24      0x152 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .debug_line    0x00003c76       0xe4 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_line    0x00003d5a      0xa2b CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_line    0x00004785      0x690 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_line    0x00004e15      0x60b CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_line    0x00005420      0x3d6 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_line    0x000057f6      0x529 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_line    0x00005d1f     0x125a CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_line    0x00006f79      0xb23 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_frame    0x00000000      0xb7c
+ *(.debug_frame)
+ .debug_frame   0x00000000      0x118 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_frame   0x00000118       0x70 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_frame   0x00000188       0x94 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_frame   0x0000021c       0x90 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_frame   0x000002ac      0x210 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_frame   0x000004bc       0xac CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_frame   0x00000568       0x60 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_frame   0x000005c8       0x24 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_frame   0x000005ec      0x188 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_frame   0x00000774       0x44 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_frame   0x000007b8       0x7c CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_frame   0x00000834       0x34 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_frame   0x00000868       0x78 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_frame   0x000008e0      0x210 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_frame   0x00000af0       0x8c CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_str      0x00000000     0x1aec
+ *(.debug_str)
+ .debug_str     0x00000000      0x3e6 C:/Program Files/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr51/crtatmega1280.o
+ .debug_str     0x000003e6     0x1706 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                                0x500 (size before relaxing)
+ .debug_str     0x00001aec      0x275 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_str     0x00001aec       0x6f CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .debug_str     0x00001aec      0x2a7 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_str     0x00001aec       0x71 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .debug_str     0x00001aec      0x1dc CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_str     0x00001aec      0x8f2 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_str     0x00001aec      0x2c9 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_str     0x00001aec      0x222 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_str     0x00001aec       0x7c CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .debug_str     0x00001aec      0x198 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_str     0x00001aec      0x9dd CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_str     0x00001aec      0x267 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_str     0x00001aec      0x446 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_str     0x00001aec      0x3eb CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_str     0x00001aec      0x450 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_str     0x00001aec      0x843 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_str     0x00001aec      0x3bd CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+                0x00000000      0x872
+ *(.debug_line_str)
+ .debug_line_str
+                0x00000000      0x872 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+                                0x203 (size before relaxing)
+ .debug_line_str
+                0x00000872      0x1a0 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_line_str
+                0x00000872       0x63 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc_isr.S.obj
+ .debug_line_str
+                0x00000872      0x159 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_line_str
+                0x00000872       0x65 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart_isr.S.obj
+ .debug_line_str
+                0x00000872      0x159 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_line_str
+                0x00000872      0x20d CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_line_str
+                0x00000872      0x187 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_line_str
+                0x00000872      0x17f CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_line_str
+                0x00000872       0x70 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask_isr.S.obj
+ .debug_line_str
+                0x00000872      0x14f CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_line_str
+                0x00000872      0x441 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_line_str
+                0x00000872      0x157 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_line_str
+                0x00000872      0x208 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_line_str
+                0x00000872      0x2b5 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_line_str
+                0x00000872      0x26d CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_line_str
+                0x00000872      0x321 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_line_str
+                0x00000872      0x279 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_loclists
+                0x00000000     0x3b53
+ *(.debug_loclists)
+ .debug_loclists
+                0x00000000      0x724 CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_loclists
+                0x00000724      0x24f CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_loclists
+                0x00000973       0xf4 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_loclists
+                0x00000a67       0xd0 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_loclists
+                0x00000b37      0xb56 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_loclists
+                0x0000168d      0x65a CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_loclists
+                0x00001ce7       0xe0 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_loclists
+                0x00001dc7       0x3c CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_loclists
+                0x00001e03      0x45d CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_loclists
+                0x00002260      0x223 CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_loclists
+                0x00002483      0x906 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_loclists
+                0x00002d89      0x290 CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_loclists
+                0x00003019      0x1c6 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_loclists
+                0x000031df      0x7e2 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_loclists
+                0x000039c1      0x192 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+                0x00000000      0x4c0
+ *(.debug_rnglists)
+ .debug_rnglists
+                0x00000000       0x8e CMakeFiles/HWPRobot.elf.dir/lib/communication/communication.c.obj
+ .debug_rnglists
+                0x0000008e       0x47 CMakeFiles/HWPRobot.elf.dir/lib/io/adc/adc.c.obj
+ .debug_rnglists
+                0x000000d5       0x49 CMakeFiles/HWPRobot.elf.dir/lib/io/uart/uart.c.obj
+ .debug_rnglists
+                0x0000011e       0x38 CMakeFiles/HWPRobot.elf.dir/lib/motor/motor.c.obj
+ .debug_rnglists
+                0x00000156       0xb7 CMakeFiles/HWPRobot.elf.dir/lib/pathFollower/pathFollower.c.obj
+ .debug_rnglists
+                0x0000020d       0x48 CMakeFiles/HWPRobot.elf.dir/lib/tools/labyrinth/labyrinth.c.obj
+ .debug_rnglists
+                0x00000255       0x25 CMakeFiles/HWPRobot.elf.dir/lib/tools/timeTask/timeTask.c.obj
+ .debug_rnglists
+                0x0000027a       0x13 CMakeFiles/HWPRobot.elf.dir/src/badISR.c.obj
+ .debug_rnglists
+                0x0000028d       0x67 CMakeFiles/HWPRobot.elf.dir/src/main.c.obj
+ .debug_rnglists
+                0x000002f4       0x2e CMakeFiles/HWPRobot.elf.dir/src/encoder/ISR.c.obj
+ .debug_rnglists
+                0x00000322       0x36 CMakeFiles/HWPRobot.elf.dir/src/position/odometrie.c.obj
+ .debug_rnglists
+                0x00000358       0x1b CMakeFiles/HWPRobot.elf.dir/src/driving/drivelogic.c.obj
+ .debug_rnglists
+                0x00000373       0x26 CMakeFiles/HWPRobot.elf.dir/src/pathLogic/pathLogic.c.obj
+ .debug_rnglists
+                0x00000399       0xf4 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/LabyrinthLogic.c.obj
+ .debug_rnglists
+                0x0000048d       0x33 CMakeFiles/HWPRobot.elf.dir/src/labyrinthLogic/searchAlgorithm.c.obj
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(HWPRobot.elf elf32-avr)
+LOAD linker stubs
